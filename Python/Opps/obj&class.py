@@ -6,6 +6,10 @@ functionality => method / behaviour
 """
 # creating class
 class MyClass:
+   """
+      this class me use for practicing and learning classes and object
+   """
+   
    pass 
 
 
@@ -23,3 +27,9 @@ print(type(obj1))
 
 # calling methods using objects
 #obj.method(arg1,arg2,....)
+
+#class doc string
+
+print(MyClass.__doc__)
+
+print(help(MyClass))
